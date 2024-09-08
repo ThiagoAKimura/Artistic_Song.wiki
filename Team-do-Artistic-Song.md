@@ -1,4 +1,4 @@
-|![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Time/Gi.jpg =250x250) | 
+|![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Time/Gi.jpg | width=100) | 
 | --- |
 | Giovanna Borges Tamagnini |
 | git diff | 
