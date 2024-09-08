@@ -1,4 +1,4 @@
-| Nome ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Logo/Logo%20Artistic%20Song%20.png) | 
+| Nome ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Time/Giovanna.jpg) | 
 | --- |
 | Giovanna Borges Tamagnini |
 | git diff | 
