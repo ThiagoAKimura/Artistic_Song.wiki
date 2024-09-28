@@ -4,7 +4,7 @@
 + [🤝 Team](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Time-Artistic-Song)
 + [📃 Casos de Uso](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Caso-de-Uso)
 
-+ [Entrega 1 - Fase de Iniciação do Projeto]
++ [Entrega 1 - Fase de Iniciação do Projeto](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Canvas-Projeto)
 
 + [Entrega 2 - Plano de Gestão de COnfiguração de Software]
 
