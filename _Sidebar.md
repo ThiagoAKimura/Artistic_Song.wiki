@@ -20,4 +20,4 @@
 + [Planejamento de Projeto: Riscos de Projeto](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Entrega-3.3-%E2%80%90-Planejamento-de-Projeto:-Riscos-de-Projeto)
 ***
 ### Entrega 3.4
-+ [Plano de Projeto: Orçamento e Quadro Kanban]
++ [Plano de Projeto: Orçamento e Quadro Kanban](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Entrega-3.4-%E2%80%90-Plano-de-Projeto:-Or%C3%A7amento-e-Quadro-Kanban)
