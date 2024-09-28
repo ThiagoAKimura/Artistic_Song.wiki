@@ -1,2 +1,6 @@
-![Canvas Projeto V1.1](Plano de Gestão de Configuração de Software GCS/Artistic Song - PGC V1.0.pdf)
-
+### Escopo do Plano
+O Plano de Gerenciamento de Configuração descreve todas as atividades do Gerenciamento
+de Controle de Configuração e Mudança que serão executadas durante o ciclo de vida do
+produto. Suas atividades envolvem identificar a configuração do software, manter sua
+integridade durante o projeto e controlar sistematicamente as mudanças. O projeto que será
+destinado é o Artistic Song onde os stakeholders deste plano serão o gestor e a sua equipe.
