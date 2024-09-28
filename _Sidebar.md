@@ -14,7 +14,7 @@
 + [Fase de Planejamento - Escopo do Projeto](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Entrega-3.1-%E2%80%90-Fase-de-Planejamento-%E2%80%90-Escopo-do-Projeto)
 ***
 ### Entrega 3.2
-+ [Fase de Planejamento - Estimativas de complexidade, esforço e custo]
++ [Fase de Planejamento - Estimativas de complexidade, esforço e custo](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Entrega-3.2-%E2%80%90-Fase-de-Planejamento-%E2%80%90-Estimativas-de-complexidade,-esfor%C3%A7o-e-custo)
 ***
 ### Entrega 3.3
 + [Planejamento de Projeto: Riscos de Projeto]
