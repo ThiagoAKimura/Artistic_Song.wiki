@@ -11,7 +11,7 @@
 + [Plano de Gestão de Configuração de Software](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Plano-de-Gest%C3%A3o-e-Configura%C3%A7%C3%A3o-de-Software-GCS)
 ***
 ### Entrega 3.1
-+ [Fase de Planejamento - Escopo do Projeto]
++ [Fase de Planejamento - Escopo do Projeto](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Entrega-3.1-%E2%80%90-Fase-de-Planejamento-%E2%80%90-Escopo-do-Projeto)
 ***
 ### Entrega 3.2
 + [Fase de Planejamento - Estimativas de complexidade, esforço e custo]
