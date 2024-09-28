@@ -17,7 +17,7 @@
 + [Fase de Planejamento - Estimativas de complexidade, esforço e custo](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Entrega-3.2-%E2%80%90-Fase-de-Planejamento-%E2%80%90-Estimativas-de-complexidade,-esfor%C3%A7o-e-custo)
 ***
 ### Entrega 3.3
-+ [Planejamento de Projeto: Riscos de Projeto]
++ [Planejamento de Projeto: Riscos de Projeto](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Entrega-3.3-%E2%80%90-Planejamento-de-Projeto:-Riscos-de-Projeto)
 ***
 ### Entrega 3.4
 + [Plano de Projeto: Orçamento e Quadro Kanban]
