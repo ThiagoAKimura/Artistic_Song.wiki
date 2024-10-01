@@ -10,4 +10,5 @@ Este documento tem como objetivo demonstrar o plano do projeto
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Planejamento%20-%20Escopo%20de%20Projeto/Crit%C3%A9rios%201.png)
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Planejamento%20-%20Escopo%20de%20Projeto/Criterio%202.png)
 <br>
-https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Planejamento%20-%20Escopo%20de%20Projeto/Requisitos%20nao%20funcionais%20.png
+<br>
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Planejamento%20-%20Escopo%20de%20Projeto/Requisitos%20nao%20funcionais%20.png)
