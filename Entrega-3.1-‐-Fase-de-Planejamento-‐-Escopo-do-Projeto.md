@@ -12,3 +12,6 @@ Este documento tem como objetivo demonstrar o plano do projeto
 <br>
 <br>
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Planejamento%20-%20Escopo%20de%20Projeto/Requisitos%20nao%20funcionais%20.png)
+
+###2.2 Definir Escopo do Projeto
+####BACKLOG INICIAL DO PRODUTO
