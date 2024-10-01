@@ -20,3 +20,5 @@ Este documento tem como objetivo demonstrar o plano do projeto
 <br>
 ### 2.3 Estimar Complexidade: Métrica Pontos por Casos de Uso – PUC
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Planejamento%20-%20Escopo%20de%20Projeto/Caso%20de%20Uso%20.png)
+
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Planejamento%20-%20Escopo%20de%20Projeto/PUCS.png)
