@@ -34,22 +34,25 @@ Este documento tem como objetivo demonstrar o plano do projeto
 
 ***
 
-****UC 2: Logar
-Tipo de interação: Complexa
-Regras de Negócio: Média - Usuário deve existir na base de dados e credenciais devem estar corretas.
-Entidades: Simples - Conta.
-Tipo de manipulação: Simples.
+#### UC 2: Logar
+* Tipo de interação: Complexa
+* Regras de Negócio: Média - Usuário deve existir na base de dados e credenciais devem estar corretas.
+* Entidades: Simples - Conta.
+* Tipo de manipulação: Simples.
 
 ***
 
-****UC 3: Buscar músicas/usuários
-Tipo de interação: Média e Complexa - Busca usuários e músicas na base de dados.
-Regras de Negócio: Simples - Música ou Artista deve existir.
-Entidades: Média - Música e Conta.
-Tipo de manipulação: Simples.
-****UC 4: Compra Online
-Tipo de interação: Simples e Complexa - Sistema acessa a API do Hostinger para venda de produtos.
-Regras de Negócio: Complexa - Loja online deve ter um catálogo, saldo suficiente por parte do ouvinte
+#### UC 3: Buscar músicas/usuários
+* Tipo de interação: Média e Complexa - Busca usuários e músicas na base de dados.
+* Regras de Negócio: Simples - Música ou Artista deve existir.
+* Entidades: Média - Música e Conta.
+* Tipo de manipulação: Simples.
+
+***
+
+#### UC 4: Compra Online
+* Tipo de interação: Simples e Complexa - Sistema acessa a API do Hostinger para venda de produtos.
+* Regras de Negócio: Complexa - Loja online deve ter um catálogo, saldo suficiente por parte do ouvinte
 e endereço deve estar na área de entrega.
-Entidades: Média - Produtos e compra.
-Tipo de manipulação: Média.
+* Entidades: Média - Produtos e compra.
+* Tipo de manipulação: Média.
