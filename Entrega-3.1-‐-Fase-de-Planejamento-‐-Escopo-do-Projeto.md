@@ -4,3 +4,4 @@ Este documento tem como objetivo demonstrar o plano do projeto
 ### 2.1 Coletar Requisitos do Projeto
 
 #### HISTÓRIAS DE USUÁRIO
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Planejamento%20-%20Escopo%20de%20Projeto/Hist%C3%B3ria%20de%20usuarios%20.png)
