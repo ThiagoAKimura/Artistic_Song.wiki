@@ -26,12 +26,11 @@ Este documento tem como objetivo demonstrar o plano do projeto
 <br>
 
 ***
-
-****UC 1: Cadastrar Usuário
-Tipo de interação: Complexa
-Regras de Negócio: Simples - Usuário não pode existir na base de dados.
-Entidades: Simples - Conta.
-Tipo de manipulação: Média.
+#### UC 1: Cadastrar Usuário
+* Tipo de interação: Complexa
+* Regras de Negócio: Simples - Usuário não pode existir na base de dados.
+* Entidades: Simples - Conta.
+* Tipo de manipulação: Média.
 
 ***
 
