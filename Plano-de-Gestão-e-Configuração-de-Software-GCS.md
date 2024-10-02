@@ -11,7 +11,6 @@ destinado é o Artistic Song onde os stakeholders deste plano serão o gestor e 
 
 ### 2.2 Identificação dos itens de Configuração
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Plano%20de%20Gest%C3%A3o%20de%20Configura%C3%A7%C3%A3o%20de%20Software%20GCS/Identifica%C3%A7%C3%A3o%20dos%20itens%20de%20configura%C3%A7%C3%A3o.png)
-![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Plano%20de%20Gest%C3%A3o%20de%20Configura%C3%A7%C3%A3o%20de%20Software%20GCS/Item%20de%20configura%C3%A7%C3%A3o%20.png)
 
 ### 2.2.1 Armazenamento dos Itens de Configuração
 Para armazenar as ICs utilizaremos o ambiente do GitHub, mais especificamente a Wiki no
