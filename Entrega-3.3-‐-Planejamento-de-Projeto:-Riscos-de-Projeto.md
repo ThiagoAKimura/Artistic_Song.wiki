@@ -11,3 +11,4 @@ Neste projeto serão analisados e monitorados os seguintes riscos:
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Riscos/Plano%20de%20Mitiga%C3%A7%C3%A3o.png)
 
 ### 3.4 Ações de Contingência
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Riscos/Plano%20de%20Contig%C3%AAncia.png)
