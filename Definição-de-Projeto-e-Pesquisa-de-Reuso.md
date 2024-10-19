@@ -10,3 +10,11 @@ Embora não haja garantia que as bandas alcançarão proporções nacionais ou i
 <br>
 <br>
 https://laboratoriodejo2021.medium.com/artistas-independentes-as-dificuldades-de-viver-daarte-na-cidade-de-s%C3%A3o-paulo-149420acdc79
+<br>
+<br>
+### Pesquisa de Reuso 
+Como a ideia é funcionar igual uma rede social, utilizaremos como referência o já conhecido Letterboxd (https://letterboxd.com/welcome/), um site/aplicativo para que os usuários possam fazer suas avaliações e reviews a respeitos dos filmes. No caso do Artistic Song será utilizado a forma de recomendação que o Letterboxd usa para fazer com que o público seja apresentado a novas músicas e artistas do seu gênero favorito baseado em antigas interações. Sendo possível interagir com outros usuários formando comunidades. Já do lado dos artistas, funcionará como o Youtube, onde será possível a criação de conteúdo diário, interação com os seguidores, divulgação e venda de produtos. Reutilizaremos também componentes como a API do Spotify para reprodução das músicas, Youtube para clipes, API de pagamentos e a aplicação do Hostinger para criação de loja online. As técnicas serão a de Linha de Produtos de Software (LPS) e Engenharia de Software Orientada a Serviços.
+<br>
+<br>
+https://letterboxd.com/welcome/
+https://www.hostinger.com.br/?utm_campaign=Brand Exact|NT:Se|LO:BR&utm_medium=ppc&gad_source=1&gclid=CjwKCAjw5qC2BhB8EiwAvqa41ouxhoitRkTlHYOf_2QFJiAZYskZSAgGr6YZlGxOu8Je2t-GUHUznBoCdlUQAvD_BwE
