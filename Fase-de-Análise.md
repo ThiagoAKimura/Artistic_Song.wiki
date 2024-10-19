@@ -1,0 +1,9 @@
+### Objetivo do Documento 
+
+O objetivo do documento é identificar, definir e analisar serviços candidatos em um projeto, com foco na transformação e otimização dos processos de negócio. O documento detalha as operações que podem ser convertidas em serviços, descreve a camada de serviços e analisa lacunas que precisam ser preenchidas para garantir uma implementação eficiente.
+
+### Definição de Serviços Candidatos
+
+### Identificação de Operações Candidatas: To Be
+
+****Nome do Processo: Postar Mídia
