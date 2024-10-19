@@ -5,6 +5,7 @@
 
 ***
 ### Entrega 1 
++ [Definição de Projeto e Pesquisa de Reuso]()
 + [Fase de Iniciação do Projeto](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Canvas-Projeto)
 ***
 ### Entrega 2
