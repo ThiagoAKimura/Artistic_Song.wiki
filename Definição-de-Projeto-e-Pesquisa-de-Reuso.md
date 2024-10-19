@@ -17,4 +17,6 @@ Como a ideia é funcionar igual uma rede social, utilizaremos como referência o
 <br>
 <br>
 https://letterboxd.com/welcome/
-https://www.hostinger.com.br/?utm_campaign=Brand Exact|NT:Se|LO:BR&utm_medium=ppc&gad_source=1&gclid=CjwKCAjw5qC2BhB8EiwAvqa41ouxhoitRkTlHYOf_2QFJiAZYskZSAgGr6YZlGxOu8Je2t-GUHUznBoCdlUQAvD_BwE
+<br>
+<br>
+https://www.hostinger.com.br/?utm_campaign=Brand-Exact|NT:Se|LO:BR&utm_medium=ppc&gad_source=1&gclid=CjwKCAjw5qC2BhB8EiwAvqa41ouxhoitRkTlHYOf_2QFJiAZYskZSAgGr6YZlGxOu8Je2t-GUHUznBoCdlUQAvD_BwE
