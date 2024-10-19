@@ -11,3 +11,14 @@ O objetivo do documento é identificar, definir e analisar serviços candidatos 
 | ------------- | 
 | Fazer Upload  | 
 | Exibir Post  | 
+
+<br>
+<br>
+
+****Nome do Processo: Curtir e Repostar****
+| Operação Candidata | 
+| ------------- | 
+| Exibir Post  | 
+| Repostar Post  | 
+| Obter comando do ouvinte* |
+* Obter comando do ouvinte = Perguntar se o ouvinte quer repostar o post e obter a resposta.
