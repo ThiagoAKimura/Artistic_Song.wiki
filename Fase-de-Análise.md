@@ -26,7 +26,7 @@ O objetivo do documento é identificar, definir e analisar serviços candidatos 
 <br>
 <br>
 
-****Nome do Processo: Buscar Música/Artista ****
+****Nome do Processo: Buscar Música/Artista****
 | Operação Candidata | 
 | ------------- | 
 | Encontrar conteúdo *  | 
@@ -36,7 +36,7 @@ O objetivo do documento é identificar, definir e analisar serviços candidatos 
 <br>
 <br>
 
-****Nome do Processo: Seguir Artistas ****
+****Nome do Processo: Seguir Artistas****
 | Operação Candidata | 
 | ------------- | 
 | Disponibilizar itens relacionados  | 
