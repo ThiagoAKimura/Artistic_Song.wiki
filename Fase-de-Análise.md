@@ -4,6 +4,6 @@ O objetivo do documento é identificar, definir e analisar serviços candidatos 
 
 ### 2 Definição de Serviços Candidatos
 
-### 2. 1Identificação de Operações Candidatas: To Be
+### 2. 1 Identificação de Operações Candidatas: To Be
 
-***Nome do Processo: Postar Mídia
+****Nome do Processo: Postar Mídia****
