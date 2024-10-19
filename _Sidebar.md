@@ -9,6 +9,7 @@
 + [Fase de Iniciação do Projeto](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Canvas-Projeto)
 ***
 ### Entrega 2
++ [Especificação de Requisitos]()
 + [Plano de Gestão de Configuração de Software](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Plano-de-Gest%C3%A3o-e-Configura%C3%A7%C3%A3o-de-Software-GCS)
 ***
 ### Entrega 3.1
