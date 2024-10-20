@@ -95,3 +95,11 @@ _*Adicionar na lista de seguidores = O sistema adiciona perfil na lista de "segu
 | Exibir detalhes do resultado |
 | Exibir perfil relacionado |
 | Adicionar na lista de seguidores |
+
+### 2.4 Serviços Candidatos
+
+### 2.5 Identificados
+
+### 2.6 Camada de Serviços
+
+### 2.7 Análise de Gaps
