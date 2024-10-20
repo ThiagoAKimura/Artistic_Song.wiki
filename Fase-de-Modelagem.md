@@ -6,7 +6,7 @@ Este documento tem como objetivo modelar os processos de negócios
 
 ### 1.2 Modelo do Processo To Be
 
-####UC_ 01 - Cadastrar Usuário####
+#### UC_ 01 - Cadastrar Usuário ####
 ####UC_02 - Logar####
 ####UC_03 - Buscar Música/Artista####
 ####UC_04 - Comprar Online####
