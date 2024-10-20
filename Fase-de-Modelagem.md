@@ -26,6 +26,13 @@ Este documento tem como objetivo modelar os processos de negócios
 ### 1.2.1 Detalhamento das tarefas do processo
 
 ### 1.3 Diagrama de Casos de Uso
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/Cadastrar%20e%20Logar.png)
+
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/Buscar%20Musica.png)
+
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/Comprar%20online.png)
+
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/Postar%20midia.png)
 
 ### 1.4 Especificação dos Casos de Uso
 
