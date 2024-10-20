@@ -79,3 +79,19 @@ _*Exibir detalhes do resultado = O sistema exibe perfil de usuário escolhido ou
 | Adicionar na lista de seguidores*  | 
 
 _*Adicionar na lista de seguidores = O sistema adiciona perfil na lista de "seguindo" do ouvinte, e o perfil do ouvinte na lista de "seguidores" do artista_
+
+### 2.3 Operações Candidatas do Projeto
+
+| Operação Candidata | 
+| ------------- | 
+| Fazer upload |
+| Exibir post |
+| Confirmar ação do ouvinte |
+| Atualizar curtidas |
+| Repostar post |
+| Validar curtida |
+| Exibir lista de resultados |
+| Retornar mensagem erro |
+| Exibir detalhes do resultado |
+| Exibir perfil relacionado |
+| Adicionar na lista de seguidores |
