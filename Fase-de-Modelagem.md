@@ -7,10 +7,18 @@ Este documento tem como objetivo modelar os processos de negócios
 ### 1.2 Modelo do Processo To Be
 
 #### UC_ 01 - Cadastrar Usuário ####
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_01.png)
 #### UC_02 - Logar ####
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_02.png)
 #### UC_03 - Buscar Música/Artista ####
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_03.png)
 #### UC_04 - Comprar Online ####
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_04.png)
 #### UC_05 - Seguir Artistas ####
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_05.png)
 #### UC_06 - Postar Mídia ####
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_06.png)
 #### UC_07 - Curtir e repostar posts ####
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_07.png)
 #### UC_08 - Visualizar videoclipe e ouvir música ####
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_08.png)
