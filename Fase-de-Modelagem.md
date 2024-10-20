@@ -5,42 +5,34 @@ Este documento tem como objetivo modelar os processos de negócios
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/Processo%20As%20Is.png)
 
 ### 1.2 Modelo do Processo To Be
-
-#### UC_ 01 - Cadastrar Usuário ####
-![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_01.png)
-#### UC_02 - Logar ####
-![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_02.png)
-#### UC_03 - Buscar Música/Artista ####
-![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_03.png)
-#### UC_04 - Comprar Online ####
-![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_04.png)
-#### UC_05 - Seguir Artistas ####
-![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_05.png)
-#### UC_06 - Postar Mídia ####
-![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_06.png)
-#### UC_07 - Curtir e repostar posts ####
-![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_07.png)
-#### UC_08 - Visualizar videoclipe e ouvir música ####
-![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_08.png)
-
-### 1.2.1 Detalhamento das tarefas do processo
+### UC_01 - Cadastrar Usuário
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_01%20-%20Cadastrar%20Usuario.png)
 
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_01%20-%20Cadastrar%20Usuario1.png)
 
+### UC_02 - Logar
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_02%20-%20Logar.png)
 
+### UC_03 - Buscar Música/Artista
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_03%20-%20Buscar%20M%C3%BAsica.png)
 
+### UC_04 - Comprar Online
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_04%20-%20Compra%20Online.png)
 
+### UC_05 - Seguir Artista
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_05%20-%20Seguir%20artistas.png)
 
+### UC_06 - Postar Mídia
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_06%20-%20Postar%20M%C3%ADdia.png)
 
+### UC_07 - Curtir e repostar posts
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_07%20-%20Curtir%20e%20repostar%20post.png)
 
+### UC_08 - Visualizar videoclipe e ouvir música
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_08%20-%20M%C3%ADdia.png)
+
+### 1.2.1 Detalhamento das tarefas do processo
+
 
 ### 1.3 Diagrama de Casos de Uso
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/Cadastrar%20e%20Logar.png)
