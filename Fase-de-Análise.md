@@ -35,8 +35,30 @@ O objetivo do documento é identificar, definir e analisar serviços candidatos 
 
 ### 2.2 Identificação de Operações Candidatas: Casos de Uso
 
-****Caso de Uso: Postar vídeo/foto
+****Caso de Uso: Postar vídeo/foto****
 | Operação Candidata - Fluxo Principal e Alternativo| 
 | ------------- | 
 | Fazer upload | 
 | Exibir post  | 
+
+****Caso de Uso: Curtir posts****
+| Operação Candidata - Fluxo Principal e Alternativo| 
+| ------------- | 
+| Exibir post | 
+| Obter comando do ouvinte  | 
+| Atualizar número de curtidas |
+
+****Caso de Uso: Repostar post****
+| Operação Candidata - Fluxo Principal e Alternativo| 
+| ------------- | 
+| Exibir post | 
+| Repostar post  | 
+| Obter comando do ouvinte |
+| Validar curtida |
+
+****Caso de Uso: Buscar por nome de artista ou música****
+| Operação Candidata - Fluxo Principal e Alternativo| 
+| ------------- | 
+| Exibir lista de resultados | 
+| Retornar mensagem de erro  | 
+_*Retornar mensagem de erro = O sistema mostra a mensagem "elemento da busca não existe"_
