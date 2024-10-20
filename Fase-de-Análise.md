@@ -61,4 +61,5 @@ O objetivo do documento é identificar, definir e analisar serviços candidatos 
 | ------------- | 
 | Exibir lista de resultados | 
 | Retornar mensagem de erro  | 
+
 _*Retornar mensagem de erro = O sistema mostra a mensagem "elemento da busca não existe"_
