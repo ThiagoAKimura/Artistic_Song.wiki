@@ -111,4 +111,9 @@ _*Adicionar na lista de seguidores = O sistema adiciona perfil na lista de "segu
 | Serviço de Artista   | Fazer upload     |               |
 | Serviço de Mostrar Conteúdo     | Exibir post       |               |
 | Serviço de Ouvinte     | Obter comando do ouvinte       |               |
-| Serviço de Curtir Post     | Atualizar número de curtidas       |            |
+| Serviço de Curtir Post     | Atualizar número de curtidas    |            |
+| Serviço de Repostar     | Repostar post       |               |
+| Serviço de Pesquisar Conteúdo    | Encontrar conteúdo     |               |
+| Serviço de Pesquisar Conteúdo    | Exibir lista de resultados     |               |
+| Serviço de Mostrar Conteúdo    | Retornar mensagem de erro       |               |
+| Serviço de Seguir Artista    | Adicionar na lista de seguidores       |               |
