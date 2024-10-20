@@ -63,3 +63,19 @@ O objetivo do documento é identificar, definir e analisar serviços candidatos 
 | Retornar mensagem de erro  | 
 
 _*Retornar mensagem de erro = O sistema mostra a mensagem "elemento da busca não existe"_
+
+****Caso de Uso: Escolher opções de músicas ou perfis****
+| Operação Candidata - Fluxo Principal e Alternativo| 
+| ------------- | 
+| Exibir lista de resultados | 
+| Exibir detalhes do resultado*  | 
+
+_*Exibir detalhes do resultado = O sistema exibe perfil de usuário escolhido ou aba da música escolhida_
+
+****Caso de Uso: Seguir a conta de algum artista****
+| Operação Candidata - Fluxo Principal e Alternativo| 
+| ------------- | 
+| Exibir perfil relacionado | 
+| Adicionar na lista de seguidores*  | 
+
+_*Adicionar na lista de seguidores = O sistema adiciona perfil na lista de "seguindo" do ouvinte, e o perfil do ouvinte na lista de "seguidores" do artista_
