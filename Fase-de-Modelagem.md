@@ -36,18 +36,10 @@ Este documento tem como objetivo modelar os processos de negócios
 
 ### 1.4 Especificação dos Casos de Uso
 
-| Nome | UC_01 |
-| --- | --- |
-| Descrição | Selecionar a opção do perfil correspondente |
-| Ator | Ouvinte e Artista |
-| Pré-condição | Ouvinte e Artista deve saber qual perfil que deseja se cadastrar|
-| Pós-condição | Opção selecionada |
-| Fluxo Principal | 1. O sistema disponibiliza duas opções para se cadastrar
-2. O ouvinte/artista entra no aplicativo e seleciona a opção correspondente ao seu perfil
-3. O sistema envia para a tela correspondente a opção selecionada |
-| Fluxo Alternativo | Não contém |
+
 
 ### 1.5 Especificação das Regras de Negócio 
+
 | ID | Descrição |
 | --- | --- |
 | RN1 | Como artista, eu posso postar meu conteúdo, para divulgar o meu trabalho  |
@@ -58,6 +50,7 @@ Este documento tem como objetivo modelar os processos de negócios
 | RN6 | Como ouvinte, eu posso comprar nas lojas onlines, para ter produtos personalizados dos artistas favoritos |
 
 ### 1.6 Especificação de Requisitos não funcionais 
+
 | ID | Descrição |
 | --- | --- |
 | RNF1 | Disponibilidade 24/7 |
