@@ -33,5 +33,5 @@ O objetivo do documento é identificar, definir e analisar serviços candidatos 
 | Disponibilizar itens relacionados  | 
 | Inserir perfil na lista de seguidores  | 
 <br>
-<br>
+
 ### 2.2 Identificação de Operações Candidatas: Casos de Uso
