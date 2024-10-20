@@ -37,10 +37,7 @@ Este documento tem como objetivo modelar os processos de negócios
 | RNF1 | Disponibilidade 24/7 |
 | RNF2 | Sistema de segurança de contas |
 | RNF3 | Tempo médio de resposta de 1 segundo  |
-| RNF4 | Escalabilidade horizontal, para crescimento de servidores conforme aumento de
-usuários |
-| RNF5 | O sistema pode ser capaz de rodar em diferentes ambientes de nuvem, como
-AWS, Google Cloud e Azure, sem a necessidade de modificação no código |
-| RNF6 | O sistema pode ser capaz de rodar em diferentes sistemas operacionais, como
-IOS e Android |
+| RNF4 | Escalabilidade horizontal, para crescimento de servidores conforme aumento de usuários |
+| RNF5 | O sistema pode ser capaz de rodar em diferentes ambientes de nuvem, como AWS, Google Cloud e Azure, sem a necessidade de modificação no código |
+| RNF6 | O sistema pode ser capaz de rodar em diferentes sistemas operacionais, como IOS e Android |
 | RNF7 | Linguagem de programação Flutter |
