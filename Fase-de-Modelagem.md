@@ -24,6 +24,23 @@ Este documento tem como objetivo modelar os processos de negócios
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_08.png)
 
 ### 1.2.1 Detalhamento das tarefas do processo
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_01%20-%20Cadastrar%20Usuario.png)
+
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_01%20-%20Cadastrar%20Usuario1.png)
+
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_02%20-%20Logar.png)
+
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_03%20-%20Buscar%20M%C3%BAsica.png)
+
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_04%20-%20Compra%20Online.png)
+
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_05%20-%20Seguir%20artistas.png)
+
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_06%20-%20Postar%20M%C3%ADdia.png)
+
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_07%20-%20Curtir%20e%20repostar%20post.png)
+
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_08%20-%20M%C3%ADdia.png)
 
 ### 1.3 Diagrama de Casos de Uso
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/Cadastrar%20e%20Logar.png)
