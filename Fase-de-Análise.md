@@ -99,6 +99,7 @@ _*Adicionar na lista de seguidores = O sistema adiciona perfil na lista de "segu
 ### 2.4 Serviços Candidatos
 
 ### 2.5 Identificados
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20An%C3%A1lise/Identificados%20.png)
 
 ### 2.6 Camada de Serviços
 
