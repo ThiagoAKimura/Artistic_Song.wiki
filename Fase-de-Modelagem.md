@@ -30,6 +30,14 @@ Este documento tem como objetivo modelar os processos de negócios
 ### 1.4 Especificação dos Casos de Uso
 
 ### 1.5 Especificação das Regras de Negócio 
+| ID | Descrição |
+| --- | --- |
+| RN1 | Como artista, eu posso postar meu conteúdo, para divulgar o meu trabalho  |
+| RN2 | Como artista, eu posso vender meus merchandises, para lucrar através dos meus produtos |
+| RN3 | Como artista, eu posso visualizar e seguir outros perfis, para ficar por dentro de outros artistas e da comunidade  |
+| RN4 | Como ouvinte, eu posso pesquisar novos artistas, a fim de conhecer novas músicas |
+| RN5 | Como ouvinte, eu posso seguir os artistas, para me manter atualizado dos novos lançamentos |
+| RN6 | Como ouvinte, eu posso comprar nas lojas onlines, para ter produtos personalizados dos artistas favoritos |
 
 ### 1.6 Especificação de Requisitos não funcionais 
 | ID | Descrição |
