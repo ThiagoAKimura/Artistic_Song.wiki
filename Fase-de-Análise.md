@@ -105,3 +105,9 @@ _*Adicionar na lista de seguidores = O sistema adiciona perfil na lista de "segu
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20An%C3%A1lise/Camada%20de%20Servi%C3%A7o.png)
 
 ### 2.7 Análise de Gaps
+
+| Serviços candidato | Operação candidata | Cenário de Reuso |
+| :---         |     :---:      |          ---: |
+| Serviço de Artista   | Fazer upload     |               |
+| Serviço de Mostrar Conteúdo     | Exibir post       |               |
+| Serviço de Ouvinte     | Obter comando do ouvinte       |               |
