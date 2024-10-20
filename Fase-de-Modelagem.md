@@ -55,7 +55,7 @@ Este documento tem como objetivo modelar os processos de negócios
 
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/Buscar%20Musica.png)
 
-![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/Comprar%20online.png)
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/caso%20compra%20online.png)
 
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/Postar%20midia.png)
 
