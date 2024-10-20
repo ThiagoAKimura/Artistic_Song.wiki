@@ -34,3 +34,9 @@ O objetivo do documento é identificar, definir e analisar serviços candidatos 
 | Inserir perfil na lista de seguidores  | 
 
 ### 2.2 Identificação de Operações Candidatas: Casos de Uso
+
+****Caso de Uso: Postar vídeo/foto
+| Operação Candidata - Fluxo Principal e Alternativo| 
+| ------------- | 
+| Fazer upload | 
+| Exibir post  | 
