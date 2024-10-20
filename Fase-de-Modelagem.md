@@ -22,3 +22,13 @@ Este documento tem como objetivo modelar os processos de negócios
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_07.png)
 #### UC_08 - Visualizar videoclipe e ouvir música ####
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_08.png)
+
+### 1.2.1 Detalhamento das tarefas do processo
+
+### 1.3 Diagrama de Casos de Uso
+
+### 1.4 Especificação dos Casos de Uso
+
+### 1.5 Especificação das Regras de Negócio 
+
+### 1.6 Especificação de Requisitos não funcionais 
