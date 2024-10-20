@@ -59,6 +59,8 @@ Este documento tem como objetivo modelar os processos de negócios
 
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/Postar%20midia.png)
 
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/caso%20visualizar%20videoclipe.pnghttps://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/caso%20visualizar%20videoclipe.png)
+
 ### 1.4 Especificação dos Casos de Uso
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_01.png)
 
