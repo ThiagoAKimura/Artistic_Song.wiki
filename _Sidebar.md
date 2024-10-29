@@ -6,6 +6,8 @@
 ***
 ### Entrega 1 
 + [Definição de Projeto e Pesquisa de Reuso](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Defini%C3%A7%C3%A3o-de-Projeto-e-Pesquisa-de-Reuso)
+***
+### Canvas do Projeto
 + [Fase de Iniciação do Projeto](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Canvas-Projeto)
 ***
 ### Itens de Configuração (ICs)
