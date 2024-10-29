@@ -33,3 +33,4 @@
 ***
 ### Operações Candidatas
 + [Fase de Análise](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Fase-de-An%C3%A1lise)
+***
