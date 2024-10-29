@@ -12,7 +12,7 @@
 + [Especificação de Requisito de Domínio](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Especifica%C3%A7%C3%A3o-de-Requisito-de-Dom%C3%ADnio)
 + [Plano de Gestão de Configuração de Software](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Plano-de-Gest%C3%A3o-e-Configura%C3%A7%C3%A3o-de-Software-GCS)
 ***
-### Entrega 3
+### Modelo As Is e To Be
 + [Fase de Modelagem](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Fase-de-Modelagem)
 ***
 ### Entrega 3.1
