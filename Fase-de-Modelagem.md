@@ -2,9 +2,11 @@
 Este documento tem como objetivo modelar os processos de negócios
 
 ### Modelo do Processo As Is
+
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/Processo%20As%20Is.png)
 
 ### Modelo do Processo To Be
+
 ### UC_01 - Cadastrar Usuário
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_01%20-%20Cadastrar%20Usuario.png)
 
@@ -31,7 +33,8 @@ Este documento tem como objetivo modelar os processos de negócios
 ### UC_08 - Visualizar videoclipe e ouvir música
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_08%20-%20M%C3%ADdia.png)
 
-### 1.2.1 Detalhamento das tarefas do processo
+### Detalhamento das tarefas do processo
+
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/Cadastro%20do%20ouvinte.png)
 
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/Cadastro%20do%20artista.png)
@@ -50,7 +53,8 @@ Este documento tem como objetivo modelar os processos de negócios
 
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/visualizar%20videoclipe.png)
 
-### 1.3 Diagrama de Casos de Uso
+### Diagrama de Casos de Uso
+
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/Cadastrar%20e%20Logar.png)
 
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/Buscar%20Musica.png)
@@ -62,6 +66,7 @@ Este documento tem como objetivo modelar os processos de negócios
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/caso%20visualizar%20videoclipe.png)
 
 ### Especificação dos Casos de Uso
+
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_01.png)
 
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_02.png)
