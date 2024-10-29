@@ -1,10 +1,10 @@
 ### Objetivo do Documento 
 Este documento tem como objetivo modelar os processos de negócios
 
-### 1.1 Modelo do Processo As Is
+### Modelo do Processo As Is
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/Processo%20As%20Is.png)
 
-### 1.2 Modelo do Processo To Be
+### Modelo do Processo To Be
 ### UC_01 - Cadastrar Usuário
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_01%20-%20Cadastrar%20Usuario.png)
 
@@ -61,7 +61,7 @@ Este documento tem como objetivo modelar os processos de negócios
 
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/caso%20visualizar%20videoclipe.png)
 
-### 1.4 Especificação dos Casos de Uso
+### Especificação dos Casos de Uso
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_01.png)
 
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_02.png)
@@ -99,7 +99,8 @@ Este documento tem como objetivo modelar os processos de negócios
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_18.png)
 
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Modelagem/UC_19.png)
-### 1.5 Especificação das Regras de Negócio 
+
+### Especificação das Regras de Negócio 
 
 | ID | Descrição |
 | --- | --- |
@@ -110,7 +111,7 @@ Este documento tem como objetivo modelar os processos de negócios
 | RN5 | Como ouvinte, eu posso seguir os artistas, para me manter atualizado dos novos lançamentos |
 | RN6 | Como ouvinte, eu posso comprar nas lojas onlines, para ter produtos personalizados dos artistas favoritos |
 
-### 1.6 Especificação de Requisitos não funcionais 
+### Especificação de Requisitos não funcionais 
 
 | ID | Descrição |
 | --- | --- |
