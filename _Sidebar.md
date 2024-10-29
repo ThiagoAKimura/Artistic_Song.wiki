@@ -4,7 +4,7 @@
 + [🤝 Team](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Time-Artistic-Song)
 
 ***
-### Entrega 1 
+### Justificativa e Pesquisa de Reuso 
 + [Definição de Projeto e Pesquisa de Reuso](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Defini%C3%A7%C3%A3o-de-Projeto-e-Pesquisa-de-Reuso)
 ***
 ### Canvas do Projeto
