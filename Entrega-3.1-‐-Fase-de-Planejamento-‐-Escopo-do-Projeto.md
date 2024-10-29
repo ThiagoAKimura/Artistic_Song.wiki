@@ -1,7 +1,7 @@
-### 1 Objetivo do Documento
+### Objetivo do Documento
 Este documento tem como objetivo demonstrar o plano do projeto
-### 2 Atividades do Planejamento do Projeto
-### 2.1 Coletar Requisitos do Projeto
+### Atividades do Planejamento do Projeto
+### Coletar Requisitos do Projeto
 
 #### HISTÓRIAS DE USUÁRIO
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Planejamento%20-%20Escopo%20de%20Projeto/Hist%C3%B3ria%20de%20usuarios%20.png)
@@ -13,6 +13,6 @@ Este documento tem como objetivo demonstrar o plano do projeto
 <br>
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Planejamento%20-%20Escopo%20de%20Projeto/Requisitos%20nao%20funcionais%20.png)
 
-### 2.2 Definir Escopo do Projeto
+### Definir Escopo do Projeto
 #### BACKLOG INICIAL DO PRODUTO
 ![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Fase%20de%20Planejamento%20-%20Escopo%20de%20Projeto/backlog%20.png)
