@@ -18,7 +18,7 @@
 ### Entrega 3.1
 + [Fase de Planejamento - Escopo do Projeto](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Entrega-3.1-%E2%80%90-Fase-de-Planejamento-%E2%80%90-Escopo-do-Projeto)
 ***
-### Estimativas de complexidade (PUCs)
+### Estimativas de Complexidade (PUCs)
 + [Fase de Planejamento - Estimativas de complexidade, esforço e custo](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Entrega-3.2-%E2%80%90-Fase-de-Planejamento-%E2%80%90-Estimativas-de-complexidade,-esfor%C3%A7o-e-custo)
 ***
 ### Riscos do Projeto
