@@ -9,6 +9,8 @@
 + [Fase de Iniciação do Projeto](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Canvas-Projeto)
 ***
 ### Entrega 2
+***
+### Requisitos de Domínios/Modelo Feature
 + [Especificação de Requisito de Domínio](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Especifica%C3%A7%C3%A3o-de-Requisito-de-Dom%C3%ADnio)
 + [Plano de Gestão de Configuração de Software](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Plano-de-Gest%C3%A3o-e-Configura%C3%A7%C3%A3o-de-Software-GCS)
 ***
