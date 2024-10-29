@@ -19,7 +19,7 @@
 ### Modelo As Is e To Be
 + [Fase de Modelagem](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Fase-de-Modelagem)
 ***
-### Entrega 3.1
+### Histórias do usuário e Backlog
 + [Fase de Planejamento - Escopo do Projeto](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Entrega-3.1-%E2%80%90-Fase-de-Planejamento-%E2%80%90-Escopo-do-Projeto)
 ***
 ### Estimativas de Complexidade (PUCs)
