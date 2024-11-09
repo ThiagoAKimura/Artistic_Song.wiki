@@ -42,3 +42,7 @@
 + [Políticas e SLA’s das Operações dos Serviços](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Pol%C3%ADticas-e-SLA%E2%80%99s-das-Opera%C3%A7%C3%B5es-dos-Servi%C3%A7os)
 + [Diagrama de Realização de Serviços](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Diagrama-de-Realiza%C3%A7%C3%A3o-de-Servi%C3%A7os)
 ***
+### Estratégia de Teste e Métricas
++ [Estratégia de Teste: Integração]()
++ [Estratégia de Teste: Performance]()
++ [Estratégia de Teste: End to End]() 
