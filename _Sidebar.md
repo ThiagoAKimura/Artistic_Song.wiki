@@ -37,3 +37,8 @@
 ### Plano de Garantia 
 + [Técnicas/Ferramentas/Registros/Checklist](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Plano-de-Garantia-de-Qualidade)
 ***
+### Design de Serviços
++ [Esquema de Mensagem/Interface de Serviços]()
++ [Políticas e SLA’s das Operações dos Serviços]()
++ [Diagrama de Realização de Serviços]()
+***
