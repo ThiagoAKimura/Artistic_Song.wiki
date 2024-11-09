@@ -38,7 +38,7 @@
 + [Técnicas/Ferramentas/Registros/Checklist](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Plano-de-Garantia-de-Qualidade)
 ***
 ### Design de Serviços
-+ [Esquema de Mensagem/Interface de Serviços]()
++ [Esquema de Mensagem/Interface de Serviços](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Esquema-de-Mensagem-Interface-de-Servi%C3%A7os)
 + [Políticas e SLA’s das Operações dos Serviços]()
 + [Diagrama de Realização de Serviços]()
 ***
