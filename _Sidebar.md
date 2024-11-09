@@ -35,5 +35,5 @@
 + [Fase de Análise](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Fase-de-An%C3%A1lise)
 ***
 ### Plano de Garantia 
-+ [Técnicas/Ferramentas/Registros/Checklist]()
++ [Técnicas/Ferramentas/Registros/Checklist](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Plano-de-Garantia-de-Qualidade)
 ***
