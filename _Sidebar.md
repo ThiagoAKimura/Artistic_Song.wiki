@@ -43,6 +43,6 @@
 + [Diagrama de Realização de Serviços](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Diagrama-de-Realiza%C3%A7%C3%A3o-de-Servi%C3%A7os)
 ***
 ### Estratégia de Teste e Métricas
-+ [Estratégia de Teste: Integração]()
++ [Estratégia de Teste: Integração](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Estrat%C3%A9gia-de-Teste:-Integra%C3%A7%C3%A3o)
 + [Estratégia de Teste: Performance]()
 + [Estratégia de Teste: End to End]() 
