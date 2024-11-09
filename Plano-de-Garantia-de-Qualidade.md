@@ -47,5 +47,5 @@ Os registros de qualidade serão armazenados da seguinte maneira:
 ### APÊNDICE
 
 ****Checklist para verificação dos Serviços do Projeto****
-(inserir imagem)
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Plano%20de%20Qualidade/Checklist1.png)
 
