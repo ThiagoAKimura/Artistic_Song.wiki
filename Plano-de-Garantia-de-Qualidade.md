@@ -14,7 +14,7 @@ entrega contínua.
 
 ### Documentação para Revisão
 
-(inserir imagem)
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Plano%20de%20Qualidade/Documento%20de%20Revisao.png)
 
 ### Técnicas de Controle da Qualidade
 
