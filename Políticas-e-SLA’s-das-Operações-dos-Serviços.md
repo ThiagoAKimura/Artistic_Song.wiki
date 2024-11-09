@@ -5,3 +5,11 @@
 | **Precisão do conteúdo**       | Verificação e atualização do conteúdo a cada 1 minuto                                 |
 | **Crescimento de conteúdo**    | Limite de 50 posts por hora                                                           |
 
+<br>
+
+| Serviço Mostrar Perfil Relacionado     |                                                                                           |
+|--------------------------|-------------------------------------------------------------------------------------------|
+| **Tempo de resposta** | Tempo médio para exibir o conteúdo será de 4 segundos                     |
+| **Acessibilidade do perfil**          | Assegurar que o perfil esteja sempre acessível                                 |
+| **Relevância dos resultados**       | Garantir que os perfis exibidos sejam relevantes para a pesquisa, SLA de 90%                                 |
+
