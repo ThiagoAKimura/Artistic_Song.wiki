@@ -1,0 +1,2 @@
+### Tipo de Teste: Teste de Performance
+![](https://github.com/ThiagoAKimura/Artistic_Song/blob/main/Estrat%C3%A9gias%20de%20Teste%20e%20M%C3%A9tricas%20de%20Gerenciamento%20de%20Servi%C3%A7os/Teste%20de%20Perfomance%20.png)
