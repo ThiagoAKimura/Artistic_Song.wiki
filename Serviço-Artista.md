@@ -42,7 +42,7 @@
 <br>
 ****Ação Corretiva 1:**** Revisar a infraestrutura de rede e ajustar a alocação de largura de banda para melhorar o tempo de upload.
 <br>
-****Ação Corretiva 2: Reiniciar o serviço e revisar logs para identificar a causa da indisponibilidade.
+****Ação Corretiva 2:**** Reiniciar o serviço e revisar logs para identificar a causa da indisponibilidade.
 <br>
 ****Ação Corretiva 3:**** Revisar e corrigir a lógica de validação de tamanho de arquivo no código do sistema, comunicar aos artistas sobre o limite de tamanho e implementar uma interface de upload para informar melhor os artistas sobre os limites.
 <br>
