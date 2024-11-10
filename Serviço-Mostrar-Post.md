@@ -7,7 +7,7 @@ Tem por objetivo manter os serviços em operação e assegurar que as políticas
 ****Métricas:****
 <br>
 <br>
-Métrica 1: Disponibilidade do conteúdo por 24 horas contínuas
+****Métrica 1:**** Disponibilidade do conteúdo por 24 horas contínuas
 <br>
 Métrica 2: Tempo médio para exibir o conteúdo
 <br>
