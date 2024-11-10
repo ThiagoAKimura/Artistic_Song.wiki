@@ -29,6 +29,8 @@ Alerta 4: Enviar um alerta para a equipe de suporte se a taxa de crescimento de 
 <br>
 
 ****Incidentes:****
+<br>
+<br>
 Incidente 1: Problemas no servidor de hospedagem ou na rede podem impedir que o conteúdo seja exibido aos ouvintes.
 <br>
 Incidente 2: Lentidão na resposta pode prejudicar a experiência do ouvinte, impactando a retenção de audiência.
