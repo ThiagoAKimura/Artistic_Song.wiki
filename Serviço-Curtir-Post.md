@@ -29,8 +29,11 @@
 <br>
 <br>
 ****Incidente 1:**** A funcionalidade de curtir está temporariamente indisponível para os ouvintes, afetando a experiência no uso da plataforma.
+<br>
 ****Incidente 2:**** A operação de curtir leva mais tempo que o desejado, causando frustração para os ouvintes.
+<br>
 ****Incidente 3:**** A capacidade de carga é excedida devido a um grande volume de curtidas simultâneas, resultando em falhas e lentidão na operação.
+<br>
 ****Incidente 4:**** Curtidas não são registradas corretamente, resultando em diferenças nos dados e impactando a confiabilidade da plataforma.
 <br>
 
