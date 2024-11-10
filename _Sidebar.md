@@ -29,7 +29,7 @@
 + [Planejamento de Projeto: Riscos de Projeto](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Planejamento-de-Projeto:-Riscos-de-Projeto)
 ***
 ### Cronograma do Projeto
-+ [Plano de Projeto: Orçamento e Quadro Kanban](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Entrega-3.4-%E2%80%90-Plano-de-Projeto:-Or%C3%A7amento-e-Quadro-Kanban)
++ [Plano de Projeto: Orçamento e Quadro Kanban](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Plano-de-Projeto:-Or%C3%A7amento-e-Quadro-Kanban)
 ***
 ### Operações Candidatas
 + [Fase de Análise](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Fase-de-An%C3%A1lise)
