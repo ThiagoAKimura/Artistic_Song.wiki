@@ -1,4 +1,4 @@
-<h1 align="center" style="font-family: 'Georgia', serif;">ustificativa da Escolha do Projeto</h1> 
+<h3 align="center" style="font-family: 'Georgia', serif;">Justificativa da Escolha do Projeto</h3> 
 
 Atualmente é perceptível que bandas e artistas, especialmente aqueles ligados a ritmos mais antigos como rock, jazz e MPB, enfrentam grandes desafios para expandir o alcance de seu trabalho. Mesmo na era da tecnologia, o que facilitaria a divulgação, na prática, isso só se aplica principalmente para bandas e artistas já consolidados. Segundo o artigo do Laboratório de Jornalismo Experimental, artistas independentes em São Paulo lidam com diversas dificuldades para viver da sua arte, incluindo a falta de acesso a espaços de divulgação e a competição desleal com grandes nomes da indústria. Apesar do avanço das plataformas digitais, os desafios permanecem, destacando a dificuldade deconquistar reconhecimento no mercado.
 <br>
