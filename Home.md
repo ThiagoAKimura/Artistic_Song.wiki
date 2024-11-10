@@ -1,6 +1,6 @@
 <h1 align="center" style="font-family: 'Georgia', serif;">ARTISTIC SONG</h1>
 
-<div style="font-family: 'Arial', sans-serif; text-align: justify;">
+<div style="font-family: 'Arial', sans-serif; text-align: center;">
   O projeto visa apoiar bandas e artistas independentes, especialmente de gêneros mais antigos como rock, jazz e MPB, que enfrentam dificuldades para crescer no mercado, mesmo com as facilidades tecnológicas atuais. A ideia é criar uma comunidade que facilite a vida dos músicos e mantenha os ouvintes sempre atualizados com novas recomendações no estilo que apreciam.</div>
 
 <br>
