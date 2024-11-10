@@ -49,3 +49,4 @@
 ***
 ### Métricas
 + [Métrica do Serviço Mostrar Post](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Servi%C3%A7o-Mostrar-Post)
++[Métrica do Serviço Curtir Post](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Servi%C3%A7o-Curtir-Post)
