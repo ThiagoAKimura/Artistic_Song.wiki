@@ -9,17 +9,17 @@ Tem por objetivo manter os serviços em operação e assegurar que as políticas
 <br>
 ****Métrica 1:**** Disponibilidade do conteúdo por 24 horas contínuas
 <br>
-Métrica 2: Tempo médio para exibir o conteúdo
+****Métrica 2:**** Tempo médio para exibir o conteúdo
 <br>
-Métrica 3: Frequência de verificação e atualização do conteúdo
+****Métrica 3:**** Frequência de verificação e atualização do conteúdo
 <br>
-Métrica 4: Frequência com que novos posts são realizados em um período.
+****Métrica 4:**** Frequência com que novos posts são realizados em um período.
 <br>
 
 ****Alertas:****
 <br>
 <br>
-Alerta 1: Enviar uma notificação para a equipe de suporte caso o conteúdo fique indisponível por mais de 1 minuto.
+****Alerta 1:**** Enviar uma notificação para a equipe de suporte caso o conteúdo fique indisponível por mais de 1 minuto.
 <br>
 Alerta 2: Gerar um alerta se o tempo médio de resposta ultrapassar 4 segundos em uma média de 5 requisições consecutivas.
 <br>
