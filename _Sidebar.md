@@ -51,3 +51,4 @@
 + [Métrica do Serviço Mostrar Post](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Servi%C3%A7o-Mostrar-Post)
 + [Métrica do Serviço Curtir Post](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Servi%C3%A7o-Curtir-Post)
 + [Métrica do Serviço Artista](https://github.com/ThiagoAKimura/Artistic_Song/wiki/Servi%C3%A7o-Artista)
++ [Métrica de Negócio](https://github.com/ThiagoAKimura/Artistic_Song/wiki/M%C3%A9trica-de-Neg%C3%B3cio)
